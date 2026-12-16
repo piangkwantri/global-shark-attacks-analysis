@@ -1,6 +1,10 @@
 # Global Shark Attack Incidents Analysis (1900–2018)
 
-An Exploratory Data Analysis (EDA) and Statistical Analysis project examining global shark attack trends, high-risk locations, victim activities, and historical fatality rates.
+An Exploratory Data Analysis (EDA) and Statistical Analysis group project examining global shark attack trends, high-risk locations, victim activities, and historical fatality rates.
+
+## My Contribution (Group Project)
+* **Role:** Data Analyst / Python Developer
+* **Responsibilities:** Designed and implemented the Python code for **Part 3 (Data Wrangling & Cleaning)** and **Part 4 (Exploratory Data Analysis & Visualization)**.
 
 ## Project Files
 * **Jupyter Notebook (Code & Analysis):** [View Notebook](./Global_Shark_Attacks_code.ipynb)
