@@ -3,8 +3,8 @@
 An Exploratory Data Analysis (EDA) and Statistical Analysis project examining global shark attack trends, high-risk locations, victim activities, and historical fatality rates.
 
 ## Project Files
-* **Jupyter Notebook (Code & Analysis):** [View Notebook](./Global_Shark_Attack_Incidents_Analysis.ipynb)
-* **Presentation Slides (PDF):** [View Presentation PDF](./Shark_Attacks_Presentation.pdf)
+* **Jupyter Notebook (Code & Analysis):** [View Notebook](./Global_Shark_Attacks_code.ipynb)
+* **Presentation Slides (PDF):** [View Presentation PDF](./Global%20Shark%20Attacks-presentation.pdf)
 * **Interactive Presentation:** [View on Canva](https://canva.link/ua1l8x514u56pvd)
 
 ## Key Insights
