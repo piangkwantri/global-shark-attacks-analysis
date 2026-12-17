@@ -19,7 +19,7 @@ An Exploratory Data Analysis (EDA) and Statistical Analysis group project examin
 
 ![Incidents and fatality rate by decade](decade_trend.png)
 
-**Reported incidents rose over the century, while the fatality rate fell from ~60% (1900s) to under 10% (2010s)**
+* **Reported incidents rose over the century, while the fatality rate fell from ~60% (1900s) to under 10% (2010s)**
 
 ![Fatal vs non-fatal incidents by activity](activity_outcome.png)
 
